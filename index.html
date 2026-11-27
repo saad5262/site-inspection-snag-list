@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#142a2a">
+  <meta name="color-scheme" content="light dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' data: blob:; object-src 'none'; base-uri 'self'">
+  <meta name="description" content="An offline site inspection workspace for snag logging, photo markup and handover reports.">
+  <title>Fieldmark · Site inspections</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23162e2b'/%3E%3Cpath d='m9 23 23-12 23 12-23 12zM11 33l21 11 21-11M11 42l21 11 21-11' fill='none' stroke='%2395ecd0' stroke-width='5' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="shell" id="shell">
+    <aside class="sidebar" id="sidebar" aria-label="Workspace sidebar"></aside>
+    <div class="workspace">
+      <header class="topbar" id="topbar"></header>
+      <main id="main" tabindex="-1"><div class="loading">Opening inspection workspace…</div></main>
+    </div>
+  </div>
+  <nav class="bottom-nav" id="bottom-nav" aria-label="Mobile navigation"></nav>
+  <div id="mobile-action"></div>
+  <dialog id="detail" class="detail-drawer" aria-labelledby="detail-heading"></dialog>
+  <dialog id="modal" class="modal" aria-labelledby="modal-heading"></dialog>
+  <dialog id="editor" class="modal annotation-modal" aria-labelledby="annotation-heading"></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  <section id="print-report" aria-label="Printable inspection report"></section>
+  <noscript>Enable JavaScript to open the inspection workspace.</noscript>
+</body>
+</html>
